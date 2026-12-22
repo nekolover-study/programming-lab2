@@ -1,0 +1,38 @@
+C++ brackets ['nst((u)av)t))f'] => nst((u)av)tf
+C++ brackets ['))а((б)'] => а(б)
+C++ brackets ['(()'] => ()
+C++ sets ['1 2 3', '2 3 4', '5 6', '3 4 5'] => 2 3 4 | 3 4 5 => 3 4 (2)
+C++ sets ['2 2 2', '4'] => 2 | 4 =>  (0)
+C++ pyramid ['3', '3 1', '2 2', '3 3'] => 5
+C++ pyramid ['3', '1 1000000000', '2 1000000000', '3 1000000000'] => 3000000000
+C++ view ['8 3 10 1 6 15 4 7 12'] => 8 10 15 12
+C++ view ['8 8 3 1'] => 8 3 1
+C++ fold ['523456795'] => 1774 slot=14 value=1774
+C++ lfu ['3 10 SET 5 7 SET 4 6 SET 3 5 SET 2 4 SET 1 3 GET 1 GET 2 GET 3 GET 4 GET 5'] => 3 4 5 -1 -1
+C++ lfu ['2 7 SET 1 10 SET 2 20 GET 1 GET 1 GET 2 SET 3 30 GET 2'] => 10 10 20 -1
+C++ lfu ['0 2 SET 1 2 GET 1'] => -1
+C++ lfu ['1 3 SET 1 2 SET 1 3 GET 1'] => 3
+C++ SETADD a => OK
+C++ SETADD a => OK
+C++ SET_AT a => TRUE
+C++ SETDEL a => OK
+C++ SET_AT a => FALSE
+Rust brackets ['nst((u)av)t))f'] => nst((u)av)tf
+Rust brackets ['))а((б)'] => а(б)
+Rust brackets ['(()'] => ()
+Rust sets ['1 2 3', '2 3 4', '5 6', '3 4 5'] => 2 3 4 | 3 4 5 => 3 4 (2)
+Rust sets ['2 2 2', '4'] => 2 | 4 =>  (0)
+Rust pyramid ['3', '3 1', '2 2', '3 3'] => 5
+Rust pyramid ['3', '1 1000000000', '2 1000000000', '3 1000000000'] => 3000000000
+Rust view ['8 3 10 1 6 15 4 7 12'] => 8 10 15 12
+Rust view ['8 8 3 1'] => 8 3 1
+Rust fold ['523456795'] => 1774 slot=14 value=1774
+Rust lfu ['3 10 SET 5 7 SET 4 6 SET 3 5 SET 2 4 SET 1 3 GET 1 GET 2 GET 3 GET 4 GET 5'] => 3 4 5 -1 -1
+Rust lfu ['2 7 SET 1 10 SET 2 20 GET 1 GET 1 GET 2 SET 3 30 GET 2'] => 10 10 20 -1
+Rust lfu ['0 2 SET 1 2 GET 1'] => -1
+Rust lfu ['1 3 SET 1 2 SET 1 3 GET 1'] => 3
+Rust SETADD a => OK
+Rust SETADD a => OK
+Rust SET_AT a => TRUE
+Rust SETDEL a => OK
+Rust SET_AT a => FALSE
